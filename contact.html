@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Delight - Contact</title>
+    <style>
+        /* Reset & base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #fffaf6;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            background:url("back.jpg")no-repeat center center fixed;
+            min-height: 100vh;
+             background-size: cover;
+        }
+         body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background-color: rgba(0,0,0,0.35); /* slight dark overlay for readability */
+        z-index: -1;
+    }
+
+
+        /* Header */
+        .shop-name {
+          
+            background-color: #fff0f0;
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .shop-name h1 {
+            font-size: 42px;
+            color: #d1495b;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Navigation */
+        nav {
+            position:sticky;
+    top:0;
+    z-index:1000;
+            background-color: #ffe3e3;
+            padding: 12px 0;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            color: #555;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #d1495b;
+        }
+
+        /* Contact Form Container */
+        .contact-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 20px;
+        }
+
+        .contact-box {
+          
+        background-color: rgba(255, 255, 255, 0.75); /* slightly transparent */
+        padding: 40px 30px;
+        border-radius: 15px;
+        max-width: 500px;
+        width: 100%;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        backdrop-filter: blur(10px); /* frosted glass effect */
+    }
+
+
+        .contact-box h1 {
+            font-size: 32px;
+            color: #d1495b;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .contact-box p {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        /* Form */
+        .contact-form label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #444;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #d1495b;
+            box-shadow: 0 0 8px rgba(209,73,91,0.2);
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 14px;
+            background-color: #d1495b;
+            color: #fff;
+            font-size: 18px;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .contact-form button:hover {
+            background-color: #a83445;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 600px) {
+            .contact-box {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <section class="shop-name">
+        <h1>Sweet Delight</h1>
+    </section>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contact Form -->
+    <div class="contact-container">
+        <div class="contact-box">
+            <h1>Contact Us</h1>
+            <p>Have a question or want to place an order? Fill out the form below!</p>
+            <form action="https://formspree.io/f/xbddarjn" method="post" class="contact-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your Name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your Email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Subject" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
